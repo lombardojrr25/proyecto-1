@@ -1,0 +1,3 @@
+- [x] Proyecto HTML sencillo creado con index.html y styles.css.
+- [x] Estructura básica y estilos agregados.
+- [ ] README.md pendiente de crear.
